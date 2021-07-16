@@ -1,6 +1,6 @@
 # Welcome to the GoodCIPA-app wiki!
 A clone of UNTAPPD except with only IPA beers.
-## Technompgies
+## Technologies
 
 ## MVP Feature List
 [MVPs](https://github.com/TheGuilbotine/GoodCIPA-app/wiki/MVP-Feature-List)
