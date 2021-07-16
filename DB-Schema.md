@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/TheGuilbotine/GoodCIPA-app/blob/main/DB-GoodCIPA.png)
