@@ -3,7 +3,7 @@ A clone of UNTAPPD except with only IPA beers.
 ## Technompgies
 
 ## MVP Feature List
-
+[MVPs](https://github.com/TheGuilbotine/GoodCIPA-app/wiki/MVP-Feature-List)
 ## Database Schema
 
 ## User Stories
