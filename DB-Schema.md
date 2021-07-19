@@ -46,5 +46,5 @@
 | updatedAt | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
-- hasMany `Users`
-- hasMany `IPAs`
+- belongsTo `Users`
+- belongsTo `IPAs`
