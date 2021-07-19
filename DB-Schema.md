@@ -31,6 +31,9 @@
 | rating | integer | NOT NULL | |
 | createdAt | timestamp | NOT NULL | |
 | updatedAt | timestamp | NOT NULL | |
+
+### Sequelize Associations
+- belongsTo `Users`
 ​
 ## Checkins 🐔
 | column name | data type | details | key |
