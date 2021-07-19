@@ -16,6 +16,21 @@
 - belongsTo `Breweries`
 - hasMany `IPAs`
 - hasMany `Checkins`
+
+##IPAs 🍺🍻
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| userId | integer | NOT NULL | FK |
+| name | string | NOT NULL UNIQUE | |
+| imageUrl | string | NOT NULL | |
+| brewery | string | NOT NULL | |
+| breweryLink | string | NOT NULL | |
+| description | text | NOT NULL | |
+| country | string | NOT NULL | |
+| rating | integer | NOT NULL | |
+| createdAt | timestamp | NOT NULL | |
+| updatedAt | timestamp | NOT NULL | |
 ​
 ## Checkins 🐔
 | column name | data type | details | key |
