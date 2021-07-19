@@ -17,39 +17,6 @@
 - hasMany `IPAs`
 - hasMany `Checkins`
 ​
-## IPAs 🍺🍻 
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| userId | integer | NOT NULL | FK |
-| breweryId | integer | NOT NULL | FK |
-| name | string | NOT NULL | |
-| imageUrl | string| NOT NULL | |
-| description | text | NOT NULL | |
-| country | string| NOT NULL | |
-| rating | integer | NOT NULL | |
-| createdAt | timestamp | NOT NULL | |
-| updatedAt | timestamp | NOT NULL | |
-​
-### Sequelize Associations
-- belongsTo `Users`
-- belongsTo `Breweries`
-- hasMany `Checkins`
-​
-## Breweries 🏭
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| ownerId | string | NOT NULL | FK |
-| title | string | NOT NULL, UNIQUE | |
-| country | string | NOT NULL | |
-| createdAt | timestamp | NOT NULL | |
-| updatedAt | timestamp | NOT NULL | |
-​
-### Sequelize Associations
-- belongsTo `Users`
-- hasMany `IPAs`
-​
 ## Checkins 🐔
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
