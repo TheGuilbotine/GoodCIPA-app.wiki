@@ -17,7 +17,7 @@
 - hasMany `IPAs`
 - hasMany `Checkins`
 
-##IPAs 🍺🍻
+## IPAs 🍺🍻
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
