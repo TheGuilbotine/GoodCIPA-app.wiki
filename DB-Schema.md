@@ -1,4 +1,4 @@
-![DB Schema](https://github.com/TheGuilbotine/GoodCIPA-app/blob/main/DB-GoodCIPA.png)
+[DB Diagram](https://github.com/TheGuilbotine/GoodCIPA-app/blob/main/New-DB-GoodCIPA.png)
 
 # Database Schema
 ​
