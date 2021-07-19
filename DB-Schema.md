@@ -25,7 +25,9 @@
 | breweryId | integer | NOT NULL | FK |
 | name | varchar | NOT NULL | |
 | imageUrl | varchar | NOT NULL | |
-| description | text | NULL | |
+| description | text | NOT NULL | |
+| country | varchar | NOT NULL | |
+| rating | integer | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
