@@ -9,8 +9,8 @@
 | username | string | NOT NULL | |
 | email | string | NOT NULL, UNIQUE | |
 | hashedPassword | string | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| createdAt | timestamp | NOT NULL | |
+| updatedAt | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
 - belongsTo `Breweries`
@@ -23,13 +23,13 @@
 | id | integer | NOT NULL | PK |
 | userId | integer | NOT NULL | FK |
 | breweryId | integer | NOT NULL | FK |
-| name | varchar | NOT NULL | |
-| imageUrl | varchar | NOT NULL | |
+| name | string | NOT NULL | |
+| imageUrl | string| NOT NULL | |
 | description | text | NOT NULL | |
-| country | varchar | NOT NULL | |
+| country | string| NOT NULL | |
 | rating | integer | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| createdAt | timestamp | NOT NULL | |
+| updatedAt | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
 - belongsTo `Users`
@@ -43,8 +43,8 @@
 | ownerId | string | NOT NULL | FK |
 | title | string | NOT NULL, UNIQUE | |
 | country | string | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| createdAt | timestamp | NOT NULL | |
+| updatedAt | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
 - belongsTo `Users`
@@ -57,8 +57,8 @@
 | comments | text | NULL | |
 | userId | integer | NOT NULL | FK |
 | ipaId | integer | NOT NULL | FK |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| createdAt | timestamp | NOT NULL | |
+| updatedAt | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
 - hasMany `Users`
